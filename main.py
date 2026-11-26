@@ -33,6 +33,7 @@ def main() -> None:
     with open(path, "w", encoding="utf-8") as f:
         f.write(TEXT + "\n")
     os.chmod(path, 0o644)
+    print(f"wrote {len(TEXT)} characters to {path}")
 
 
 if __name__ == "__main__":
